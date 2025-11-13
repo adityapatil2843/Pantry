@@ -1,0 +1,12 @@
+{
+  "name": "pantry",
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && nodemon src/index.js",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
